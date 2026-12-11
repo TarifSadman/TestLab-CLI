@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Date checking holidays</title>
+    </head>
+
+    <body>
+        <div style="text-align: center; font-size: 200px">:D</div>
+
+        <script>
+            Date.prototype.checkForHolidays = function (d) {
+                var resultantDays = d;
+                for (var i = 1; i <= d; i++) {
+                    var calculatingDate = new Date(this.valueOf() + 864e5 * i);
+                    console.log(calculatingDate);
+                    if (calculatingDate.getDay() == 0 || calculatingDate.getDay() == 6) {
+                        resultantDays++;
+                        d++;
+                    }
+                }
+                return resultantDays;
+            };
+            Date.prototype.addDays = function (d) {
+                d = this.checkForHolidays(d);
+                console.log(d);
+                return new Date(this.valueOf() + 864e5 * d);
+            };
+            window.myDate = new Date("2021-07-27");
+        </script>
+    </body>
+</html>

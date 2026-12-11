@@ -1,0 +1,13 @@
+{
+  "id": "1796759658945_8385_CRO_00",
+  "name": "CRO-00",
+  "type": "A/B",
+  "website": "Daals",
+  "variations": [
+    "control",
+    "v1"
+  ],
+  "createdAt": "2026-12-08T19:54:18.945Z",
+  "createdAtReadable": "12/9/2026, 1:54:18 AM",
+  "lastUpdated": "2026-12-08T19:54:19.080Z"
+}

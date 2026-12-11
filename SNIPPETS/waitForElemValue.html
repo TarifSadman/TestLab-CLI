@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Wait for element value</title>
+        <style>
+            span.text {
+                font-size: 200px;
+                text-align: center;
+                height: 300px;
+                width: 300px;
+                line-height: 300px;
+                background-color: red;
+            }
+
+            .text {
+                display: none;
+            }
+
+            .text.visible {
+                display: block;
+            }
+        </style>
+        <script>
+            // Manually inserting the text after 3s
+            setTimeout(function () {
+                document.querySelector(".text").innerText = "5";
+            }, 3000);
+            var waiter;
+
+            (function waitForTextToFill() {
+                // Recheck if element is filled on every 300ms
+                waiter = setInterval(function () {
+                    var elem = document.querySelector(".text");
+                    if (elem && elem.innerText) {
+                        elem.classList.add("visible");
+                        clearInterval(waiter);
+                    }
+                }, 300);
+
+                // Clearing the interval if content doesn't load after 10s
+                setTimeout(function () {
+                    clearInterval(waiter);
+                }, 10000);
+            })();
+        </script>
+    </head>
+
+    <body>
+        <span class="text"></span>
+    </body>
+</html>

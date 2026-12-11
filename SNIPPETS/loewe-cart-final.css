@@ -1,0 +1,83 @@
+::-webkit-scrollbar-track {
+    background-color: transparent;
+}
+::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+::-webkit-scrollbar,
+::-webkit-scrollbar:hover {
+    width: 7px;
+}
+.capds-minicart--empty__actions {
+    background: #fff;
+}
+button.capds-minicart--empty__button {
+    border: none;
+    font-family:
+        Avus,
+        Yu Gothic,
+        Hiragino Kaku Gothic Pro,
+        Meiryo,
+        sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 14px;
+    letter-spacing: 0.03em;
+    color: #ffffff;
+    background: #1a1919;
+    padding: 1rem 1.9rem;
+}
+.capds-minicart--empty__button__wrapper {
+    padding-bottom: 25px;
+    border-bottom: 1px solid #dadada;
+    margin-bottom: 37px;
+}
+#js-minicart .capds-minicart--container {
+    height: 100%;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+img.capds-minicart--empty__image {
+    height: 150px;
+    object-fit: cover;
+    width: 75%;
+}
+#minicart-panel .capds-minicart--empty__title {
+    font-family:
+        Avus,
+        Yu Gothic,
+        Hiragino Kaku Gothic Pro,
+        Meiryo,
+        sans-serif;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 17px;
+    letter-spacing: 0.05em;
+    color: #000000;
+    margin-top: 0 !important;
+    text-align: left;
+    display: block;
+}
+#minicart-panel {
+    --top-space: 2rem;
+}
+#minicart-panel .capds-panel__top {
+    height: var(--top-space);
+}
+#minicart-panel .capds-panel__close {
+    top: var(--top-space);
+}
+#minicart-panel .capds-panel__container {
+    padding-top: var(--top-space);
+}
+#minicart-panel .capds-minicart--empty__button__wrapper {
+    margin-bottom: var(--top-space);
+}
+#minicart-panel .capds-panel__container--minicart .capds-minicart-asset {
+    height: calc(100% - 20rem + var(--top-space));
+}
